@@ -19,7 +19,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/Nasmedia-Tech/iOS-SSP-Mediation-SPM.git",
-            from: "2.5.0"
+            from: "2.6.0"
         )
     ],
     targets: [
